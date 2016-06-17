@@ -1,5 +1,5 @@
-[הדף הראשי](https://github.com/GamerTunerit/Guide/wiki)    
-[FAQ](https://github.com/GamerTunerit/Guide/wiki/FAQ)    
+[הדף הראשי](https://github.com/GamerTunerit/Guide/הדף-הראשי)    
+[FAQ](https://github.com/GamerTunerit/Guide/wiki/שאלות-ותשובות)    
 [Troubleshooting](https://github.com/GamerTunerit/Guide/wiki/Troubleshooting)    
 **[Get Started](https://github.com/GamerTunerit/Guide/wiki/Get-Started)**
 
