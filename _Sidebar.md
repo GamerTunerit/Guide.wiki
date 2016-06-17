@@ -1,7 +1,7 @@
 [הדף הראשי](https://github.com/GamerTunerit/Guide/הדף-הראשי)    
-[FAQ](https://github.com/GamerTunerit/Guide/wiki/שאלות-ותשובות)    
-[Troubleshooting](https://github.com/GamerTunerit/Guide/wiki/Troubleshooting)    
-**[Get Started](https://github.com/GamerTunerit/Guide/wiki/Get-Started)**
+[שאלות ותשובות](https://github.com/GamerTunerit/Guide/wiki/שאלות-ותשובות)    
+[בעיות ופתרונות](https://github.com/GamerTunerit/Guide/wiki/בעיות-ופתרונות)    
+**[לפני שנתחיל](https://github.com/GamerTunerit/Guide/wiki/לפני-שנתחיל)**
 
 
 [OTP Info](https://github.com/Plailect/Guide/wiki/OTP-Info)    
