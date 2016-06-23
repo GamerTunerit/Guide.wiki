@@ -1,4 +1,4 @@
-[הדף הראשי](https://github.com/GamerTunerit/Guide/דף-ראשי)    
+[הדף הראשי](https://github.com/GamerTunerit/Guide/wiki/%D7%93%D7%A3-%D7%A8%D7%90%D7%A9%D7%99)    
 [שאלות ותשובות](https://github.com/GamerTunerit/Guide/wiki/שאלות-ותשובות)    
 [בעיות ופתרונות](https://github.com/GamerTunerit/Guide/wiki/בעיות-ופתרונות)    
 **[לפני שנתחיל](https://github.com/GamerTunerit/Guide/wiki/לפני-שנתחיל)**
