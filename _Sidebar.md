@@ -4,8 +4,8 @@
 **[לפני שנתחיל](https://github.com/GamerTunerit/Guide/wiki/לפני-שנתחיל)**
 
 
-[מידע על ה-OTP](https://github.com/GamerTunerit/Guide/wiki/מידע-על-ה-OTP)    
-[גדלי NAND](https://github.com/GamerTunerit/Guide/wiki/גדלי-NAND)    
+[OTP-מידע על ה](https://github.com/GamerTunerit/Guide/wiki/מידע-על-ה-OTP)    
+[NAND גדלי](https://github.com/GamerTunerit/Guide/wiki/גדלי-NAND)    
 [סוגי מכשירים](https://github.com/GamerTunerit/Guide/wiki/סוגי-מכשירים)    
 
 
