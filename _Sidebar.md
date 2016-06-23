@@ -4,9 +4,9 @@
 **[לפני שנתחיל](https://github.com/GamerTunerit/Guide/wiki/לפני-שנתחיל)**
 
 
-[OTP Info](https://github.com/Plailect/Guide/wiki/OTP-Info)    
-[NAND Size](https://github.com/Plailect/Guide/wiki/NAND-Size)    
-[Device Info](https://github.com/Plailect/Guide/wiki/Device-Info)    
+[OTP Info](https://github.com/GamerTunerit/Guide/wiki/מידע-על-ה-OTP)    
+[NAND Size](https://github.com/GamerTunerit/Guide/wiki/גדלי-NAND)    
+[Device Info](https://github.com/GamerTunerit/Guide/wiki/סוגי-מכשירים)    
 
 
 [Part 1 - Homebrew](https://github.com/Plailect/Guide/wiki/Part-1-(Homebrew))    
